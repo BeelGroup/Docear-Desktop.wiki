@@ -2,4 +2,7 @@
 How to get the source code from GitHub and compile Docear for the first time.
 
 # [[Contribute Changes - Workflow]]
-How to contribute changes to Docear
+How to contribute changes to Docear.
+
+# [[Milestones and Labels]]
+How milestones and labels are used.
