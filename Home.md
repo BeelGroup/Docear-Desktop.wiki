@@ -19,7 +19,7 @@ Please post any questions and support requests in our [forum](http://www.docear.
 ## Test new version
 You want to help us test new version?
 Binaries of developmental releases can be found in a dropbox folder: https://www.dropbox.com/sh/qd0eangvw85ni9n/AADuDiRwUMdVoXn37NEgkIHMa?dl=0
-** DO NOT USE THESE FOR PRODUCTION. **
+**DO NOT USE THESE FOR PRODUCTION.**
 Please create issues for any bugs that you find.
 
 ## [[Developer Guide]]
