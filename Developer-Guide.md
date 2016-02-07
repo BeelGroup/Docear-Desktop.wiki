@@ -6,3 +6,6 @@ How to contribute changes to Docear.
 
 # [[Milestones and Labels]]
 How milestones and labels are used.
+
+# [[Code Structure and Documentation]]
+Comments about how the code is structured.
